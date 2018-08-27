@@ -12,4 +12,20 @@ libraries-override:
 
 ## Multiline display of events title
 
-@todo
+Use ellipsis on rows content for inline titles.
+Don't forget vendor prefixes, use e.g. [PostCSS](https://postcss.org/).
+
+    .rbc-ellipsis,
+    .rbc-row-segment .rbc-event-content {
+        display: block;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+    }
+
+Remove it for multiline display
+
+    .rbc-ellipsis,
+    .rbc-row-segment .rbc-event-content {
+        display: block;
+    }
